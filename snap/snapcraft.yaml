@@ -5,13 +5,30 @@ title: HyperFrames
 icon: snap/gui/hyperframes.png
 summary: Create, preview and render HTML video compositions
 description: |
-  HyperFrames creates HTML video compositions and renders videos locally with
-  Chromium and FFmpeg. On amd64, launch HyperFrames from the application menu
-  to use the desktop Studio. The command-line application and browser-based
-  Studio are available on both amd64 and arm64.
+  HyperFrames creates HTML video compositions and renders them to videos on
+  your computer. The desktop Studio is available on amd64; the command line
+  and the browser Studio also work on arm64.
 
-  Create a project with hyperframes init my-video, preview it with
-  hyperframes preview my-video, and render it with hyperframes render my-video.
+  **Getting started**
+
+  On amd64, open HyperFrames from your application menu. To create, preview
+  and render a project from a terminal:
+
+     hyperframes init my-video --example blank
+     cd my-video
+     hyperframes preview
+     hyperframes render --output output.mp4
+
+  **Access**
+
+  HyperFrames can use projects and media in your home directory. To record
+  with your microphone, run:
+
+     sudo snap connect hyperframes:audio-record
+
+  To save sign-ins and API keys in your desktop keyring, run:
+
+     sudo snap connect hyperframes:password-manager-service
 license: Apache-2.0
 grade: stable
 confinement: strict

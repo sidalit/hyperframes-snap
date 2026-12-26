@@ -1,6 +1,6 @@
 name: hyperframes
 base: core26
-version: '0.10.71'
+version: '0.10.74'
 title: HyperFrames
 icon: snap/gui/hyperframes.png
 summary: Create, preview and render HTML video compositions
